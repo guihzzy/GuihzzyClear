@@ -86,53 +86,46 @@ const secoesMenu: SecaoMenu[] = [
     ],
   },
   {
-    titulo: "Mensagens",
-    icone: <MessageSquare size={16} />,
+    titulo: "Limpeza",
+    icone: <Trash2 size={16} />,
     itens: [
       { titulo: "Limpar DM", icone: <Trash2 size={16} />, href: "/limpar-dm" },
-      { titulo: "Limpar DM dos Amigos", icone: <Trash2 size={16} />, href: "/limpar-dm-amigos" },
-      { titulo: "Limpar DMs Abertas", icone: <Trash2 size={16} />, href: "/limpar-dms" },
+      { titulo: "Limpar Amigos", icone: <UserMinus size={16} />, href: "/limpar-dm-amigos" },
+      { titulo: "DMs Abertas", icone: <MessageSquare size={16} />, href: "/limpar-dms" },
       { titulo: "Limpar Package", icone: <Package size={16} />, href: "/limpar-package" },
       { titulo: "Fechar DMs", icone: <PhoneOff size={16} />, href: "/fechar-dms" },
     ],
   },
   {
-    titulo: "Conta",
+    titulo: "Gestão de Conta",
     icone: <UserCog size={16} />,
     itens: [
       { titulo: "Remover Amigos", icone: <UserMinus size={16} />, href: "/remover-amigos" },
       { titulo: "Sair de Servidores", icone: <LogOutIcon size={16} />, href: "/sair-servidores" },
-    ],
-  },
-  {
-    titulo: "Servidores",
-    icone: <Server size={16} />,
-    itens: [
       { titulo: "Clonar Servidor", icone: <Copy size={16} />, href: "/clonar-servidor" },
       { titulo: "Scraper Ícones", icone: <Image size={16} />, href: "/scraper-icones" },
     ],
   },
   {
-    titulo: "Call",
+    titulo: "Controle de Call",
     icone: <PhoneCall size={16} />,
     itens: [
-      { titulo: "Desconectar Call", icone: <PhoneOff size={16} />, href: "/desconectar-call" },
-      { titulo: "Mover Call", icone: <MoveRight size={16} />, href: "/mover-call" },
-      { titulo: "Farm Call", icone: <Timer size={16} />, href: "/farm-call" },
+      { titulo: "Listar Membros", icone: <Users size={16} />, href: "/listar-call" },
+      { titulo: "Desconectar", icone: <PhoneOff size={16} />, href: "/desconectar-call" },
+      { titulo: "Mover Membros", icone: <MoveRight size={16} />, href: "/mover-call" },
       { titulo: "Mutar Call", icone: <MicOff size={16} />, href: "/mutar-call" },
       { titulo: "Ensurdecer Call", icone: <VolumeX size={16} />, href: "/ensurdecer-call" },
-      { titulo: "Listar Call", icone: <Users size={16} />, href: "/listar-call" },
-      { titulo: "Elevador", icone: <MoveRight size={16} />, href: "/elevador" },
-      { titulo: "Coleira", icone: <Anchor size={16} />, href: "/coleira" },
-      { titulo: "Proteger User", icone: <Shield size={16} />, href: "/proteger-user" },
-      { titulo: "Privar Call", icone: <Lock size={16} />, href: "/privar-call" },
     ],
   },
   {
-    titulo: "Dados",
-    icone: <Database size={16} />,
+    titulo: "Automação & Call",
+    icone: <Sparkles size={16} />,
     itens: [
-      { titulo: "Backups", icone: <Archive size={16} />, href: "/backups" },
+      { titulo: "Farm Call", icone: <Timer size={16} />, href: "/farm-call" },
+      { titulo: "Elevador", icone: <ChevronUp size={16} />, href: "/elevador" },
+      { titulo: "Coleira", icone: <Anchor size={16} />, href: "/coleira" },
+      { titulo: "Proteger User", icone: <Shield size={16} />, href: "/proteger-user" },
+      { titulo: "Privar Call", icone: <Lock size={16} />, href: "/privar-call" },
     ],
   },
   {
@@ -141,6 +134,7 @@ const secoesMenu: SecaoMenu[] = [
     itens: [
       { titulo: "Dashboard", icone: <Radio size={16} />, href: "/monitoramento" },
       { titulo: "Configuração", icone: <Settings size={16} />, href: "/monitoramento/config" },
+      { titulo: "Backups", icone: <Archive size={16} />, href: "/backups" },
     ],
   },
   {

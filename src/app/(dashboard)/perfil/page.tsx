@@ -465,9 +465,12 @@ export default function PaginaPerfil() {
                     </div>
 
                     <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-widest text-muted-foreground/30">
-                      <span>Nível {nitro.currentIdx + 1}</span>
+                      <span>{nitro.current?.name ?? "Assinante"}</span>
                       {nitro.next ? (
-                        <span>Faltam {nitro.daysToNext} dias para {nitro.next.name}</span>
+                        <div className="flex items-center gap-2">
+                          <span className="text-muted-foreground/40 lowercase">{nitro.daysToNext}d p/ evoluir</span>
+                          <img src={nitro.next.img} alt={nitro.next.name} className="h-4 w-4 opacity-30 grayscale" />
+                        </div>
                       ) : (
                         <span className="text-emerald-400/60">Nível Máximo Atingido</span>
                       )}
@@ -537,9 +540,12 @@ export default function PaginaPerfil() {
                     </div>
 
                     <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-widest text-muted-foreground/30">
-                      <span>Nível {boost.prevMonth} Meses</span>
+                      <span>{boost.prevMonth} {boost.prevMonth === 1 ? 'Mês' : 'Meses'}</span>
                       {boost.nextMonth > 0 ? (
-                        <span>Faltam {boost.daysToNext} dias para {boost.nextMonth}m</span>
+                        <div className="flex items-center gap-2">
+                          <span className="text-muted-foreground/40 lowercase">{boost.daysToNext}d p/ evoluir</span>
+                          {boost.nextImg && <img src={boost.nextImg} alt="Próximo Boost" className="h-4 w-4 opacity-30 grayscale" />}
+                        </div>
                       ) : (
                         <span className="text-emerald-400/60">Nível Máximo Atingido</span>
                       )}

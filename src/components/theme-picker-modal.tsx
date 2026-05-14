@@ -42,11 +42,23 @@ function MiniPreview({ theme, cor }: { theme?: ThemeDefinition; cor?: string }) 
 
   return (
     <div
-      className="h-full w-full rounded-lg overflow-hidden"
+      className="h-full w-full rounded-lg overflow-hidden relative"
       style={{ background: bg }}
     >
+      {/* Background Image Preview */}
+      {theme?.backgroundImage && (
+        <div 
+          className="absolute inset-0 z-0 bg-cover bg-center opacity-20"
+          style={{ 
+            backgroundImage: `url(${theme.backgroundImage})`,
+            maskImage: 'radial-gradient(circle at center, black, transparent)',
+            WebkitMaskImage: 'radial-gradient(circle at center, black, transparent)'
+          }}
+        />
+      )}
+
       {/* Sidebar */}
-      <div className="flex h-full">
+      <div className="flex h-full relative z-10">
         <div className="w-[22%] h-full flex flex-col gap-1 p-1.5" style={{ background: sidebar, borderRight: `1px solid ${border}` }}>
           <div className="h-1.5 w-3/4 rounded-full" style={{ background: primary }} />
           <div className="h-1 w-full rounded-full opacity-40" style={{ background: muted }} />

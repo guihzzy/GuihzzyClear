@@ -252,6 +252,7 @@ async function listarMembros(client: any, cfg: CallUtilsConfig) {
     deaf: member.voice.deaf,
     streaming: member.voice.streaming,
     selfVideo: member.voice.selfVideo,
+    avatarUrl: member.user.displayAvatarURL({ dynamic: true, size: 128 }),
   }))
 
   return {

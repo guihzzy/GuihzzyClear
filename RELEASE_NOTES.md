@@ -1,6 +1,23 @@
 # GuihzzyClear - Release Notes
 
 ## [1.5.9] - 2026-05-14
+### 🎨 Temas & Personalização (v1.5.9.3)
+- **Novos Temas Exclusivos:**
+    - **Panda 🐼:** Estética monocromática minimalista com paleta em tons de preto profundo e branco puro.
+    - **Gatos 🐱:** Visual aconchegante com tons quentes de marrom e laranja (ginger).
+- **Variantes de Fundo:**
+    - **Hello Kitty:** Adicionada variante "Kitty Pattern" (hellokittybg4.png).
+    - **Kuromi:** Adicionadas variantes "Midnight Style" (kuromi2.png) e "Dark Pastel" (kuromi3.png).
+- **Preview de Temas:** O seletor de temas agora exibe uma miniatura (MiniPreview) com o papel de parede real do tema, facilitando a identificação visual.
+
+### 🚀 UX & Sidebar (v1.5.9.3)
+- **Reorganização da Sidebar:**
+    - Novo agrupamento lógico: **Limpeza**, **Gestão de Conta**, **Controle de Call**, **Automação & Call** e **Monitoramento**.
+    - Redução drástica da poluição visual e melhoria na categorização de ferramentas.
+    - Atualização de ícones para maior clareza visual e ergonomia.
+- **Correção: Listar Call:** Avatares dos membros agora são carregados corretamente conforme os dados do usuário, eliminando placeholders genéricos.
+- **Insignias & Evolução:** Adicionado indicador de "Dias para Evoluir" (ex: 65d p/ evoluir) e preview visual da próxima insígnia de Nitro/Boost no Perfil.
+
 ### ✨ Redesign Premium (Glassmorphism v2)
 - **Perfil:** Redesign completo com cards estatísticos, visualização de insígnias e layout responsivo premium.
 - **Limpar DM:** 
