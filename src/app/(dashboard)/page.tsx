@@ -84,14 +84,14 @@ interface AnalyticsData {
 }
 
 const NITRO_LEVELS = [
-  { days: 30,   name: "Bronze",    img: "https://ik.imagekit.io/xys3wb0qo/badges/bronze.png" },
-  { days: 90,   name: "Prata",     img: "https://ik.imagekit.io/xys3wb0qo/badges/silver.png" },
-  { days: 180,  name: "Ouro",      img: "https://ik.imagekit.io/xys3wb0qo/badges/gold.png" },
-  { days: 365,  name: "Platina",   img: "https://ik.imagekit.io/xys3wb0qo/badges/platinum.png" },
-  { days: 730,  name: "Diamante",  img: "https://ik.imagekit.io/xys3wb0qo/badges/diamond.png" },
+  { days: 30, name: "Bronze", img: "https://ik.imagekit.io/xys3wb0qo/badges/bronze.png" },
+  { days: 90, name: "Prata", img: "https://ik.imagekit.io/xys3wb0qo/badges/silver.png" },
+  { days: 180, name: "Ouro", img: "https://ik.imagekit.io/xys3wb0qo/badges/gold.png" },
+  { days: 365, name: "Platina", img: "https://ik.imagekit.io/xys3wb0qo/badges/platinum.png" },
+  { days: 730, name: "Diamante", img: "https://ik.imagekit.io/xys3wb0qo/badges/diamond.png" },
   { days: 1095, name: "Esmeralda", img: "https://ik.imagekit.io/xys3wb0qo/badges/emerald.png" },
-  { days: 1825, name: "Rubi",      img: "https://ik.imagekit.io/xys3wb0qo/badges/ruby.png" },
-  { days: 2190, name: "Opala",     img: "https://ik.imagekit.io/xys3wb0qo/badges/opal.png" },
+  { days: 1825, name: "Rubi", img: "https://ik.imagekit.io/xys3wb0qo/badges/ruby.png" },
+  { days: 2190, name: "Opala", img: "https://ik.imagekit.io/xys3wb0qo/badges/opal.png" },
 ]
 
 function getNitroProgress(premiumSince: string) {
@@ -118,11 +118,11 @@ function getNitroProgress(premiumSince: string) {
 }
 
 const BOOST_LEVELS: Record<number, string> = {
-  1:  "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost1.svg",
-  2:  "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost2.svg",
-  3:  "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost3.svg",
-  6:  "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost4.svg",
-  9:  "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost5.svg",
+  1: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost1.svg",
+  2: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost2.svg",
+  3: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost3.svg",
+  6: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost4.svg",
+  9: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost5.svg",
   12: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost6.svg",
   15: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost7.svg",
   18: "https://ik.imagekit.io/xys3wb0qo/boosts/discordboost8.svg",
@@ -209,13 +209,13 @@ export default function PaginaInicial() {
   useEffect(() => {
     api.getAnalytics()
       .then((res) => setAnalytics(res.data as AnalyticsData))
-      .catch(() => {})
+      .catch(() => { })
   }, [])
 
   const statsData = useMemo(() => {
     if (!analytics) return null
     const toolActions = analytics.toolActions || []
-    
+
     const recentActivity = [...analytics.cleanups.map(c => ({
       id: c.id,
       type: 'cleanup',
@@ -238,7 +238,7 @@ export default function PaginaInicial() {
       const d = new Date(now)
       d.setDate(d.getDate() - i)
       const label = d.toLocaleDateString('pt-BR', { weekday: 'short' })
-      const start = new Date(d.setHours(0,0,0,0)).getTime()
+      const start = new Date(d.setHours(0, 0, 0, 0)).getTime()
       const end = start + 86400000
       const count = [...analytics.cleanups, ...toolActions].filter(a => {
         const t = new Date(a.date).getTime()
@@ -278,7 +278,7 @@ export default function PaginaInicial() {
                 </div>
               )}
             </h1>
-            <p className="text-[11px] text-muted-foreground/40 font-bold uppercase tracking-widest">Painel de Controle • GuihzzyClear v1.5.8</p>
+            <p className="text-[11px] text-muted-foreground/40 font-bold uppercase tracking-widest">Painel de Controle • GuihzzyClear v1.5.9</p>
           </div>
         </div>
 
@@ -332,15 +332,15 @@ export default function PaginaInicial() {
                 Analytics <ArrowRight size={10} className="ml-1" />
               </Button>
             </div>
-            
+
             <div className="flex-1 w-full">
               {statsData ? (
                 <ResponsiveContainer width="100%" height="100%">
                   <AreaChart data={statsData.chartData}>
                     <defs>
                       <linearGradient id="colorValue" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="5%" stopColor="hsl(var(--primary))" stopOpacity={0.2}/>
-                        <stop offset="95%" stopColor="hsl(var(--primary))" stopOpacity={0}/>
+                        <stop offset="5%" stopColor="hsl(var(--primary))" stopOpacity={0.2} />
+                        <stop offset="95%" stopColor="hsl(var(--primary))" stopOpacity={0} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(255,255,255,0.02)" />
@@ -401,10 +401,10 @@ export default function PaginaInicial() {
                   <div key={task.id} className="rounded-xl border border-border/10 bg-background/20 p-2.5">
                     <div className="flex items-center justify-between mb-2">
                       <p className="text-[10px] font-black text-foreground truncate pr-2">{TOOL_LABELS[task.tool] || task.tool}</p>
-                      <span className="text-[9px] font-black text-primary">{task.total > 0 ? Math.round((task.progress/task.total)*100) : 0}%</span>
+                      <span className="text-[9px] font-black text-primary">{task.total > 0 ? Math.round((task.progress / task.total) * 100) : 0}%</span>
                     </div>
                     <div className="h-1 w-full rounded-full bg-secondary/20 overflow-hidden">
-                      <div className="h-full bg-primary transition-all duration-500" style={{ width: `${task.total > 0 ? (task.progress/task.total)*100 : 5}%` }} />
+                      <div className="h-full bg-primary transition-all duration-500" style={{ width: `${task.total > 0 ? (task.progress / task.total) * 100 : 5}%` }} />
                     </div>
                   </div>
                 ))

@@ -1,6 +1,6 @@
 # GuihzzyClear - Release Notes
 
-## [1.5.8] - 2026-05-14
+## [1.5.9] - 2026-05-14
 ### ✨ Redesign Premium (Glassmorphism v2)
 - **Perfil:** Redesign completo com cards estatísticos, visualização de insígnias e layout responsivo premium.
 - **Limpar DM:** 
@@ -10,12 +10,12 @@
     - Padronização visual para Limpar Amigos, DMs Abertas, Package e Fechar DMs.
 - **Sair de Servidores:** Novo dashboard de desvinculação com indicadores de risco e progresso detalhado.
 - **Clonar Servidor:** Fluxo visual de clonagem "Origem → Destino" com componentes de seleção de servidor (`GuildPicker`) e monitoramento de sincronização.
-- **Monitoramento Premium (v1.5.8.2):**
+- **Monitoramento Premium (v1.5.9.2):**
     - Redesign integral das páginas de Dashboard, Configuração, Sessão e Perfil de Usuário.
     - Implementação de Timeline de Eventos de alta fidelidade com indicadores de status dinâmicos.
     - Integração de `ChannelPicker` embedded para seleção simplificada de alvos.
     - Correções críticas de estabilidade e proteção de dados (Null-Safety) em todos os fluxos de monitoramento.
-- **Backups & Visualizador de Chat (v1.5.8.2):**
+- **Backups & Visualizador de Chat (v1.5.9.2):**
     - Interface de backups completamente modernizada com sistema de busca e filtragem.
     - Visualizador de mensagens com fidelidade visual superior (estilo Discord Premium).
     - Novo **Lightbox de Mídias** com controles de zoom, navegação e download integrado.
@@ -29,10 +29,10 @@
     - Padronização de cores: `Emerald` (Live), `Violet` (Atividade), `Red` (Interrupção), `Primary` (Foco).
     - Unificação de loadings (`Loader2`) e feedbacks de transição em toda a suíte.
 
-### 🎨 UX — Pickers Embedded (v1.5.8.1)
+### 🎨 UX — Pickers Embedded (v1.5.9.1)
 - **Padrão Unificado de Seleção:** Todos os campos de ID (Canal, Servidor, Categoria) agora utilizam o padrão `embedded` com o botão `ChevronsUpDown` integrado dentro do próprio campo de input, seguindo o modelo do Limpar DM. Afetados: `Mutar Call`, `Ensurdecer Call`, `Listar Call`, `Elevador`, `Coleira`, `Proteger User`, `Privar Call`, `Farm Call`, `Clonar Servidor`, `Desconectar Call`, `Mover Call`.
 - **Redesign: Mover Call:** Novo layout premium com separador visual animado entre Origem e Destino, screen de resultado com contadores e animação de sucesso.
-- **Redesign: Desconectar Call:** Completamente refeito no padrão glassmorphism v1.5.8 com picker embedded, cards informativos e telas de sucesso/erro elaboradas.
+- **Redesign: Desconectar Call:** Completamente refeito no padrão glassmorphism v1.5.9 com picker embedded, cards informativos e telas de sucesso/erro elaboradas.
 - **GuildPicker & ChannelPicker:** Adicionada prop `embedded` em ambos os componentes. Visual do Popover atualizado para glassmorphism (`backdrop-blur`, `bg-card/90`, `rounded-2xl`).
 
 ### 🛠️ Estabilidade & Core

@@ -1,9 +1,11 @@
 
 import { useLocation } from "react-router-dom"
 import { Link } from "react-router-dom"
-import { ChevronRight, Home, LogOut, Minus, Square, X } from "lucide-react"
+import { ChevronRight, Home, LogOut, Minus, RefreshCcw, Sparkles, Square, X, Loader2 } from "lucide-react"
 import { useSidebar } from "./sidebar-context"
 import { api } from "@/lib/api-client"
+import { useUpdater } from "@/hooks/use-updater"
+import { cn } from "@/lib/utils"
 
 interface ItemBreadcrumb {
   titulo: string
@@ -43,6 +45,7 @@ const mapaRotas: Record<string, string> = {
 
 export function NavegacaoSuperior() {
   const { toggle } = useSidebar()
+  const { status, checkForUpdates, installUpdate } = useUpdater()
   const caminhoAtual = useLocation().pathname
   const segmentos = caminhoAtual.split("/").filter(Boolean)
 
@@ -120,8 +123,41 @@ export function NavegacaoSuperior() {
       </div>
 
       <div className="flex items-center gap-4">
-        <div className="h-2 w-2 animate-pulse rounded-full bg-primary" />
-        <span className="text-xs text-muted-foreground">Online</span>
+        {/* Botão de Atualização */}
+        <div className="flex items-center" style={{ WebkitAppRegion: 'no-drag' } as React.CSSProperties}>
+          {status.status === 'available' || status.status === 'downloaded' ? (
+            <button
+              onClick={status.status === 'downloaded' ? installUpdate : undefined}
+              className={cn(
+                "flex h-8 items-center gap-2 rounded-lg px-3 text-[10px] font-black uppercase tracking-widest transition-all animate-in fade-in zoom-in duration-300",
+                status.status === 'downloaded' 
+                  ? "bg-emerald-500 text-white shadow-lg shadow-emerald-500/20 hover:scale-105" 
+                  : "bg-primary text-primary-foreground shadow-lg shadow-primary/20"
+              )}
+            >
+              <Sparkles size={12} className="animate-pulse" />
+              {status.status === 'downloaded' ? 'Instalar Agora' : 'Update Disponível'}
+            </button>
+          ) : (
+            <button
+              onClick={() => checkForUpdates()}
+              disabled={status.status === 'checking' || status.status === 'downloading'}
+              className="flex h-8 w-8 items-center justify-center rounded-lg bg-secondary/50 text-muted-foreground transition-all hover:bg-secondary hover:text-foreground disabled:opacity-50 group"
+              title="Verificar Atualizações"
+            >
+              {status.status === 'checking' || status.status === 'downloading' ? (
+                <Loader2 size={14} className="animate-spin text-primary" />
+              ) : (
+                <RefreshCcw size={14} className="group-hover:rotate-180 transition-transform duration-500" />
+              )}
+            </button>
+          )}
+        </div>
+
+        <div className="flex items-center gap-2">
+          <div className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
+          <span className="text-[10px] font-black uppercase tracking-widest text-muted-foreground/50">Online</span>
+        </div>
 
         <button
           onClick={handleLogout}

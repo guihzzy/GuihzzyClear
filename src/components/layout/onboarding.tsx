@@ -128,8 +128,11 @@ export function Onboarding({ onComplete }: OnboardingProps) {
 
       <div className="relative z-10 w-full max-w-[420px] px-6 py-12 animate-in fade-in duration-700">
         <div className="mb-10 flex flex-col items-center text-center">
-          <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-3xl bg-primary shadow-2xl shadow-primary/20 rotate-3">
-            <Zap size={40} className="text-primary-foreground fill-primary-foreground/20" />
+          <div className="relative mb-6">
+            <div className="absolute -inset-4 bg-primary/20 blur-2xl rounded-full animate-pulse" />
+            <div className="relative flex h-20 w-20 items-center justify-center rounded-3xl bg-primary shadow-2xl shadow-primary/20 rotate-3 transition-transform hover:rotate-0 duration-500 group cursor-default">
+              <Zap size={40} className="text-primary-foreground fill-primary-foreground/20 group-hover:scale-110 transition-transform duration-500" />
+            </div>
           </div>
           
           <h1 className="text-3xl font-black tracking-tight text-foreground mb-1">
