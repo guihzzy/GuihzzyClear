@@ -1,0 +1,22 @@
+# Ignorar TUDO por padrão (Proteção total do código-fonte)
+/*
+
+# Permitir apenas arquivos de metadados e configuração pública
+!/package.json
+!/package-lock.json
+!/README.md
+!/RELEASE_NOTES.md
+!/electron-builder.yml
+!/.gitignore
+!/public/
+!/public/icon.png
+!/public/icon.ico
+
+# Ignorar pastas de desenvolvimento e build (mesmo se permitidas acima por acidente)
+node_modules/
+dist-electron/
+dist-frontend/
+release/
+.data/
+.env*
+*.log
