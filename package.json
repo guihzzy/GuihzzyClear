@@ -1,6 +1,8 @@
 {
   "name": "guihzzyclear",
   "version": "1.5.7",
+  "description": "Premium All-in-One Discord Tools Dashboard",
+  "author": "Guihzzy",
   "private": false,
   "main": "dist-electron/electron/main.js",
   "scripts": {
