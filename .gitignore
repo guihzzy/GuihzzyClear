@@ -9,6 +9,8 @@
 !/electron-builder.yml
 !/.gitignore
 !/public/
+!/src/
+!/server/
 !/public/icon.png
 !/public/icon.ico
 
