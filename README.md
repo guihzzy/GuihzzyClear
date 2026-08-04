@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.imgur.com/mVHdsND.png" alt="GuihzzyClear" width="800">
+<img src="https://i.imgur.com/QgqxC11.png" alt="GuihzzyClear" width="800">
 
 <br>
 
@@ -21,7 +21,7 @@
 
 ---
 
-### [🚀 BAIXAR ÚLTIMA VERSÃO (v1.5.7)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
+### [🚀 BAIXAR ÚLTIMA VERSÃO ](https://github.com/guihzzy/GuihzzyClear/releases/latest)
 
 <sub>Instalação em um clique • Auto-update integrado • 100% Seguro</sub>
 
