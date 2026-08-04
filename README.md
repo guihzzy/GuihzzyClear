@@ -92,6 +92,11 @@ Sempre que uma nova versão é lançada no GitHub, o painel detecta automaticame
 Com certeza! O sistema Multi-Conta permite que você alterne entre perfis instantaneamente sem precisar deslogar.
 </details>
 
+<details>
+<summary><b>Eu tomo banimento no Discord?</b></summary>
+O GuihzzyClear foi desenvolvido para operar da forma mais segura possível. No entanto, o uso de qualquer ferramenta de automação em contas pessoais (self-bot) vai contra os Termos de Serviço (TOS) do Discord. Recomendamos utilizar as ferramentas (como limpeza em massa e farm de calls) com moderação e pausas para não levantar suspeitas. O uso da ferramenta é de sua inteira responsabilidade.
+</details>
+
 <br>
 
 ---
