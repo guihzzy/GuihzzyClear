@@ -9,7 +9,7 @@
 
 <br>
 
-[![Versão](https://img.shields.io/badge/VERS%C3%83O-1.5.7-blue?style=for-the-badge&color=5865F2)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
+[![Versão](https://img.shields.io/badge/VERS%C3%83O-1.7.0-blue?style=for-the-badge&color=5865F2)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
 &nbsp;
 [![Download](https://img.shields.io/badge/DOWNLOAD-DISPON%C3%8DVEL-green?style=for-the-badge&color=57F287)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
 &nbsp;
