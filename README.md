@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.imgur.com/QgqxC11.png" alt="GuihzzyClear" width="800">
+<img src="https://i.imgur.com/q3M3K8d.png" alt="GuihzzyClear" width="800">
 
 <br>
 
