@@ -9,7 +9,7 @@
 
 <br>
 
-[![Versão](https://img.shields.io/badge/VERS%C3%83O-1.7.1-blue?style=for-the-badge&color=5865F2)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
+[![Versão](https://img.shields.io/badge/VERS%C3%83O-V26.2-blue?style=for-the-badge&color=5865F2)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
 &nbsp;
 [![Download](https://img.shields.io/badge/DOWNLOAD-DISPON%C3%8DVEL-green?style=for-the-badge&color=57F287)](https://github.com/guihzzy/GuihzzyClear/releases/latest)
 &nbsp;
@@ -34,7 +34,7 @@
 O **GuihzzyClear** não é apenas mais uma ferramenta — é um ecossistema completo desenvolvido para quem exige o máximo de performance e segurança no Discord. Com mais de **20 ferramentas integradas**, você tem o controle total na ponta dos seus dedos.
 
 - 🛡️ **Segurança Máxima:** Tudo roda localmente. Seus tokens e dados nunca saem da sua máquina.
-- ⚡ **Performance:** Desenvolvido com Electron + Vite para uma experiência fluida e sem travamentos.
+- ⚡ **Performance:** Desenvolvido em Rust + Tauri v2 para uma experiência fluida e sem travamentos.
 - 🎨 **Design Premium:** Interface moderna com suporte a temas, animações suaves e layouts inteligentes.
 - 🔄 **Ecossistema Integrado:** WebSocket em tempo real para monitoramento instantâneo de calls e mensagens.
 
