@@ -1,5 +1,12 @@
 # GuihzzyClear - Release Notes
 
+## [V26.3] - 2026-11-28 (V26.3)
+### ✨ Novidades
+- **Auto-Update Direto:** Ao clicar em **Baixar e Atualizar**, o painel baixa o instalador, aplica a atualização silenciosamente e reinicia o aplicativo automaticamente.
+- **Farm Call & UI:** Exibição correta da conta selecionada nos cards do Farm Call, eliminação de blips no polling e botão **Pausar Operação** sem borda/bolha.
+
+---
+
 ## [26.2.0] - 2026-11-28 (V26.2)
 ### ✨ Novidades
 - **Pausar e Retomar Operações:** Controle ao vivo de **Pausar / Retomar** nas telas **Limpar DM**, **Limpar DM Amigos**, **Limpar DMs**, **Limpar Tudo** e **Tasks**, com atualização via WebSocket (`tool:progress`), pausa do cronômetro decorrido e interrupção imediata entre delays (`TaskControl::wait_delay`).
