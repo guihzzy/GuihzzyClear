@@ -1,9 +1,18 @@
 # GuihzzyClear - Release Notes
 
-## [V26.3] - 2026-11-28 (V26.3)
+## [26.3.0] - 2026-11-28 (V26.3)
 ### ✨ Novidades
-- **Auto-Update Direto:** Ao clicar em **Baixar e Atualizar**, o painel baixa o instalador, aplica a atualização silenciosamente e reinicia o aplicativo automaticamente.
-- **Farm Call & UI:** Exibição correta da conta selecionada nos cards do Farm Call, eliminação de blips no polling e botão **Pausar Operação** sem borda/bolha.
+- **Auto-Update Direto (Download → Instalação → Reinício):** Ao clicar em **Baixar e Atualizar** no banner de atualização, o painel baixa o novo instalador, aplica a atualização silenciosamente em segundo plano e reinicia o aplicativo automaticamente sem exigir cliques extras.
+- **Pausar e Retomar Operações:** Controle ao vivo de **Pausar / Retomar** nas ferramentas **Limpar DM**, **Limpar DM Amigos**, **Limpar DMs**, **Limpar Tudo** e **Tasks**, com sincronização via WebSocket (	ool:progress), congelamento automático do cronômetro decorrido e interrupção imediata entre delays (TaskControl::wait_delay).
+- **Progresso em Tempo Real Durante a Busca (BUSCANDO):** Contadores ao vivo de ENCONTRADAS, TOTAL DE MENSAGENS, TEMPO RESTANTE, VELOCIDADE e porcentagem (%) exibidos já durante a varredura de mensagens em **Limpar DM**, **Limpar DM Amigos**, **Limpar DMs**, **Limpar Tudo** e **Backups**.
+- **Instalador Dark Unificado (Estilo do Painel):** Interface frameless em preto OLED sem cabeçalho dividido, controles flutuantes de janela, extração ultrarrápida em zstd e desinstalação/migração automática de versões antigas em Electron (<= 1.8.0) preservando %APPDATA%\GuihzzyClear.
+
+### 🐛 Correções & Melhorias
+- **Insígnias do Discord & Tela Inicial:** Links de badges corrigidos para o repositório oficial (guihzzy/discord-badges, incluindo **Apoiador Inicial** discordearlysupporter.svg e **Desenvolvedor Pioneiro** discordbotdev.svg), sincronização completa via /profile na tela inicial (Nitro, Boost, Quest, Orb, HypeSquad, etc.) e cura automática de URLs antigas salvas no cache local (	okens.json e ackups.json).
+- **Status da Conta na Barra Lateral:** Corrigido o mapeamento de status do Gateway (connected / conta válida salva → **Conectada** com indicador verde) eliminando o falso aviso de **Inválida**.
+- **Farm Call:** Exibição correta do nome e avatar da conta selecionada nos cards ativos, remoção de re-renders desnecessários que causavam *blips* visuais durante o polling e remoção do botão **Ouvir a Call (Ao Vivo)**.
+- **Scanner de Contas Automático:** Deduplicação por ID de usuário, normalização de perfil/avatar/insígnias e eliminação de contas exibidas como ? DESCONHECIDO.
+- **Segurança & UI:** Bloqueio do menu de contexto nativo do navegador/WebView2 (botão direito) e atalhos de inspeção em produção preservando os menus internos do painel, além da remoção da borda/bolha do botão **Pausar Operação**.
 
 ---
 
