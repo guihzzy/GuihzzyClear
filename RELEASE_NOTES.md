@@ -9,7 +9,7 @@
 - **Monitoramento mais confiável:** O monitoramento de calls, mensagens e status agora usa a mesma conexão da conta, reduzindo oscilações e quedas durante o uso.
 
 ### 🐛 Correções & Melhorias
-- **Contas sendo invalidadas após adicionar:** Corrigido o problema em que contas recém-adicionadas — principalmente de navegadores — eram desconectadas e marcadas como inválidas poucos segundos depois.
+- **Contas sendo invalidadas após adicionar:** Corrigido o problema em que contas recém-adicionadas, principalmente de navegadores, eram desconectadas e marcadas como inválidas poucos segundos depois.
 - **Validação de tokens no scanner:** O scanner agora valida cada conta de acordo com a origem correta, evitando invalidar tokens que estavam funcionando.
 - **Erro de conexão mais claro:** Quando uma conta não consegue autenticar, o painel mostra o erro na hora e para de tentar reconectar sem parar.
 - **Compatibilidade sempre atualizada:** O painel mantém automaticamente as informações necessárias para continuar compatível com as versões atuais do Discord e dos navegadores.
