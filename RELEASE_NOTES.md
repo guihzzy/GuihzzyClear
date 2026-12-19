@@ -1,5 +1,20 @@
 # GuihzzyClear - Release Notes
 
+## [26.4.0] - 2026-12-19 (V26.4)
+### Novidades
+- **Identidade de Cliente Unificada (Correção Definitiva de Sessão/Token):** Novo `IdentityService` central mantém User-Agent, client hints (`Sec-CH-UA`), `X-Super-Properties`, `client_build_number`, `client_launch_id`, `launch_signature` e `client_heartbeat_session_id` consistentes entre REST, Gateway, IDENTIFY e Monitoramento. Isso elimina o ciclo de invalidação de sessão `close 1001` → `4003 (Not authenticated)` → `4004 (Authentication failed)` causado quando o Discord detecta identidade divergente na mesma conta.
+- **Perfis de Identidade por Origem:** Suporte a perfis `desktop` (Discord Windows/Electron), `chrome`, `brave`, `edge`, `firefox` e `mobile`, com dados públicos atualizados automaticamente a cada 30 minutos (build number atual via API de propriedades, versões dos navegadores e cookies Cloudflare da página de login).
+- **Scanner e Adição Manual com Origem Correta:** O scanner local valida cada token usando a identidade compatível com o navegador/app de origem (`Google Chrome`, `Brave`, `Microsoft Edge`, `Opera`, `Vivaldi`, `Discord`, `Canary`, `PTB`). O modal de adicionar conta e o onboarding agora permitem escolher a origem do token manual, e o perfil permite alternar entre Desktop, Chrome, Brave, Edge, Firefox e Mobile.
+- **Gateway Atualizado (QoS Heartbeat + Resume):** IDENTIFY com properties completas e `capabilities: 1767421`, heartbeat QoS em OP 40 (incluindo resposta a OP 1), evento OP 41 de tempo de sessão no READY e a cada 30 minutos, RESUME automático via `resume_gateway_url` e tratamento detalhado de códigos de fechamento (4004 marcado como erro fatal, 4007/4009 limpam a sessão).
+- **Monitoramento Alinhado ao Cliente Real:** Conexões de monitoramento usam os mesmos headers de upgrade, IDENTIFY, heartbeats OP 40/41 e RESUME do Gateway principal, herdando a plataforma da conta correspondente quando disponível.
+
+### Correções
+- **Tokens de Navegador Queimados ao Validar:** O scanner e o cadastro de tokens agora registram a identidade da plataforma antes de qualquer requisição `/users/@me`, evitando derrubar tokens recém-gerados por divergência de User-Agent/Super-Properties.
+- **Parsing em Produção:** Substituídas as propriedades fixas antigas (build `335000`, Electron/Chromium antigos) por dados atuais com fallbacks seguros.
+- **Logs e Diagnóstico do Gateway:** Códigos e motivos de fechamento do WebSocket agora são registrados com clareza, e o status da conta passa a `error` imediatamente em falhas de autenticação `4004` sem loop infinito de reconexão.
+
+---
+
 ## [26.3.0] - 2026-11-28 (V26.3)
 ### ✨ Novidades
 - **Auto-Update Direto (Download → Instalação → Reinício):** Ao clicar em **Baixar e Atualizar** no banner de atualização, o painel baixa o novo instalador, aplica a atualização silenciosamente em segundo plano e reinicia o aplicativo automaticamente sem exigir cliques extras.
